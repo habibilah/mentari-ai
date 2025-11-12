@@ -169,3 +169,8 @@ Thumbs.db
 tests/__pycache__/
 test_output/
 debug.log
+
+# Virtual environment
+venv/
+.env
+
